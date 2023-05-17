@@ -24,7 +24,7 @@ This function starts the in-app review flow and can be triggered at any time thr
 
 **Syntax:**
 
-> ```
+> ```gml
 > MobileReview_Show()
 > ```
 

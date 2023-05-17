@@ -8,8 +8,11 @@ The Mobile Review extension works both on Android (using [Google Play In-App Rev
 
 This section hosts some info on this extension.
 
-* [Extension's Features](features)
 * [Limitations](limitations)
+
+## Features
+
+Show in-app review layout.
 
 ## Modules
 

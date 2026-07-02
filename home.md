@@ -4,15 +4,12 @@
 
 The Mobile Review extension works both on Android (using [Google Play In-App Reviews API](https://developer.android.com/guide/playcore/in-app-review)) and on iOS (using the native [StoreKit Framework](https://developer.apple.com/documentation/storekit)) and lets you prompt users to submit ratings and reviews without the inconvenience of leaving your app or game.
 
-## Info
+## Guides
 
-This section hosts some info on this extension.
+The following pages will help you get up and running with the extension:
 
+* [Getting Started](getting_started)
 * [Limitations](limitations)
-
-## Features
-
-Show in-app review layout.
 
 ## Modules
 
